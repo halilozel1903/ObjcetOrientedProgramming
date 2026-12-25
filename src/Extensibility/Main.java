@@ -1,7 +1,7 @@
 package Extensibility;
 
 /*
-    Extebsibility : Önceden oluşturulmuş herhangi bir uygulama yapısını kalıtım - çok biçimlilik kullanarak
+    Extensibility : Önceden oluşturulmuş herhangi bir uygulama yapısını kalıtım - çok biçimlilik kullanarak
     genişletmektir diyebiliriz. Bu yolla sürekli tekrar etmemiz gereken işlemlerden kurtulabilmekteyiz.
     Şayet şekiller örneğimizdeki şekillerin sayısını ve ona bağlı alt sınıflar tam olarak net değilse
     genişletilebilirlik tam da aradığımız yöntem olacaktır.

@@ -11,7 +11,7 @@ public class Main {
 
         CemberDaire d2 = new CemberDaire(); // yeni nesne
 
-        System.out.println("Nesne üzerinden tüm sayı : "+d2.getOlusturulanNesneSayisi()); // 2
+        System.out.println("Olusturulan cemberdaire nesne sayısı :"+CemberDaire.getOlusturulanNesneSayisi()); // 2
 
         CemberDaire d3 = new CemberDaire();
         System.out.println("Olusturulan cemberdaire nesne sayısı :"+CemberDaire.getOlusturulanNesneSayisi()); // 3

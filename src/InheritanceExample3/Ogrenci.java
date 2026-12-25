@@ -35,6 +35,6 @@ public class Ogrenci extends Personel{
 
     @Override
     public String getKimlikBilgileri() {
-        return super.getKimlikBilgileri()+"Ogrenci No : "+ogrNo;
+        return super.getKimlikBilgileri()+" Ogrenci No : "+ogrNo;
     }
 }

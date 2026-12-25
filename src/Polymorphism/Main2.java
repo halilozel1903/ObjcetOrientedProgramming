@@ -18,18 +18,16 @@ public class Main2 {
     private static void sekilAlanlariHesapla(Object gelenNesne) {
 
 
-        if (gelenNesne instanceof GeometrikSekil){
-            GeometrikSekil g = (GeometrikSekil) gelenNesne;
-            System.out.println("Şekil alanı : "+g.alanHesapla());
-        }else if (gelenNesne instanceof Kare){
-            Kare k = (Kare) gelenNesne;
+        // Alt sınıflar üst sınıftan önce kontrol edilmeli. Kare ve Dikdortgen aynı zamanda
+        // birer GeometrikSekil olduğu için sıra ters olsaydı bu dallara hiç girilmezdi.
+        if (gelenNesne instanceof Kare k){
             System.out.println("Kare alanı : "+k.alanHesapla());
-        }else{
-            Dikdortgen d = (Dikdortgen) gelenNesne;
+        }else if (gelenNesne instanceof Dikdortgen d){
             System.out.println("Dikdörtgen alanı : "+d.alanHesapla());
+        }else if (gelenNesne instanceof GeometrikSekil g){
+            System.out.println("Şekil alanı : "+g.alanHesapla());
+        }else{
+            System.out.println("Bu nesne bir geometrik şekil değil.");
         }
-
-
-
     }
 }

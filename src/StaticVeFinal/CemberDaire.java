@@ -7,7 +7,7 @@ public class CemberDaire {
 
     private double yaricap;
     private static int olusturulanNesneSayisi; // set etmeden Class tarafından erisilir.
-    private final double PI = 3.14;
+    private static final double PI = Math.PI; // sabit olduğu için tüm nesneler ortak kullanır.
 
 
     public CemberDaire(){ // parametresiz constructor

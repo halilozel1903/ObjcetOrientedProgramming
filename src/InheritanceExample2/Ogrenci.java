@@ -37,6 +37,6 @@ public class Ogrenci extends Personel{
 
     @Override
     public String toString() { // üst sınıftaki değeri al ve noyu ekle ve kullan.
-        return super.toString() + "Ogrenci No : "+ogrNo;
+        return super.toString() + " Ogrenci No : "+ogrNo;
     }
 }
