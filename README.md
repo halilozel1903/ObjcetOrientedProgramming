@@ -1,11 +1,39 @@
-# Objcet Oriented Programming ⚔️
+# Object Oriented Programming in Java
 
-It's an Object Oriented Programming (OOP) Project developed with `Java`.
+[![CI](https://github.com/halilozel1903/ObjcetOrientedProgramming/actions/workflows/ci.yml/badge.svg)](https://github.com/halilozel1903/ObjcetOrientedProgramming/actions/workflows/ci.yml)
 
-## Contents 📝
-- [Composition](https://github.com/halilozel1903/ObjcetOrientedProgramming/tree/master/src/Composition)
-- [Constructor](https://github.com/halilozel1903/ObjcetOrientedProgramming/tree/master/src/Constructor)
-- [Inheritance](https://github.com/halilozel1903/ObjcetOrientedProgramming/tree/master/src/Inheritance)
-- [Method](https://github.com/halilozel1903/ObjcetOrientedProgramming/tree/master/src/MethodlaraNesneYollamak)
-- [Polymorphism](https://github.com/halilozel1903/ObjcetOrientedProgramming/tree/master/src/Polymorphism)
-- [Static-Final](https://github.com/halilozel1903/ObjcetOrientedProgramming/tree/master/src/StaticVeFinal)
+Small Java examples of the main object oriented programming (OOP) concepts. Each folder has its own classes and a `Main` class that prints the result. Class names and comments are in Turkish.
+
+## Examples
+
+| Folder | What it shows |
+| --- | --- |
+| [Constructor](src/Constructor) | Default and overloaded constructors |
+| [MethodlaraNesneYollamak](src/MethodlaraNesneYollamak) | Passing primitives and objects to methods |
+| [StaticVeFinal](src/StaticVeFinal) | `static` counters and `final` constants |
+| [Composition](src/Composition) | A car that owns an engine |
+| [Inheritance](src/Inheritance) | Extending a class and overriding its methods |
+| [InheritanceExample1](src/InheritanceExample1) | Two similar classes without inheritance |
+| [InheritanceExample2](src/InheritanceExample2) | The same classes with inheritance and setters |
+| [InheritanceExample3](src/InheritanceExample3) | The same classes with `super(...)` constructors |
+| [Polymorphism](src/Polymorphism) | One method that works with every shape, and `instanceof` patterns |
+| [Extensibility](src/Extensibility) | Adding a new shape without changing existing code |
+| [BurgerKraliUygulamasi](src/BurgerKraliUygulamasi) | A burger shop that brings the concepts together |
+
+## Run
+
+You need JDK 21. The Gradle wrapper downloads Gradle 9.9.4.
+
+```bash
+./gradlew example -Pname=Composition
+```
+
+Replace `Composition` with any folder name from the table. You can also open the project in IntelliJ IDEA and run a `Main` class.
+
+## Test
+
+```bash
+./gradlew test
+```
+
+The tests run every example and check the burger prices, the shape areas and the square class.

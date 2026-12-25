@@ -66,12 +66,12 @@ public class Ogrenci {
 
     public String getKimlikBilgileri(){
 
-        return "Kimlik bilgileri : İsmi : "+isim+" Soyisim : "+soyisim+" Yaş :"+yas+"Ogrenci no :"+ogrNo;
+        return "Kimlik bilgileri : İsmi : "+isim+" Soyisim : "+soyisim+" Yaş :"+yas+" Ogrenci no :"+ogrNo;
     }
 
 
     @Override
     public String toString() {
-        return "Kimlik bilgileri To String : İsmi : "+isim+" Soyisim : "+soyisim+" Yaş :"+yas+"Ogrenci no :"+ogrNo;
+        return "Kimlik bilgileri To String : İsmi : "+isim+" Soyisim : "+soyisim+" Yaş :"+yas+" Ogrenci no :"+ogrNo;
     }
 }

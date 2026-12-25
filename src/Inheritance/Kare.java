@@ -3,6 +3,18 @@ package Inheritance;
 public class Kare extends GeometrikSekil{
 
 
+    // Karenin kenarları eşittir, biri değişince diğeri de değişir.
+    @Override
+    public void setEn(int en) {
+        super.setEn(en);
+        super.setBoy(en);
+    }
+
+    @Override
+    public void setBoy(int boy) {
+        setEn(boy);
+    }
+
     @Override
     public String toString() {
 
