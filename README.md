@@ -4,6 +4,8 @@
 
 Small Java examples of the main object oriented programming (OOP) concepts. Each folder has its own classes and a `Main` class that prints the result. Class names and comments are in Turkish.
 
+<img src="docs/screenshots/output.png" width="562" alt="Terminal with the output of ./gradlew -q example -Pname=Polymorphism">
+
 ## Examples
 
 | Folder | What it shows |
